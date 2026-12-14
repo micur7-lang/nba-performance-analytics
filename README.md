@@ -1,9 +1,9 @@
 # NBA Career Performance Analytics Engine
 
-An automated, modular Extract, Transform, Load (ETL) pipeline written in Python designed to process and analyze ~4,000 historical professional athlete career records.
+An automated, modular Python data pipeline (Extract, Transform, Load) designed to process, clean, and analyze ~4,000 historical professional athlete career records.
 
 ## Project Architectural Overview
-This project implements a structured data engineering pipeline that automates the ingestion, sanitization, and structured reporting of player performance metrics. By breaking the pipeline into specialized, decoupled functions, the engine enforces strict data integrity and transformations—enabling seamless analytical computation of athlete career trajectories.
+This project automates the process of loading raw spors statistics, cleaning messy entries, and ranking player performance. By breaking the pipeline into specialized, decoupled functions, the engine enforces strict data integrity and transformations—enabling seamless analytical computation of athlete career trajectories.
 
 ### Key Software Engineering Patterns Featured:
 * **Modular ETL Pipeline Architecture:** Separates data operations into distinct functional stages (Ingestion, Cleaning, Transformation, Filtering, and Reporting).
@@ -13,7 +13,7 @@ This project implements a structured data engineering pipeline that automates th
 
 ## Tech Stack & Technical Domain
 * **Language:** Python 3.x
-* **Core Paradigms:** Functional programming, functional decomposition, stream processing concepts.
+* **Concepts:** Data Pipelines, Data Cleaning & Validation, Unit Testing (unittest).
 * **Domains Addressed:** Data Engineering, Predictive Analytics, Sports Informatics.
 
 ## Structural Layout
@@ -22,18 +22,19 @@ nba-performance-analytics/
 │
 ├── src/
 │   ├── __init__.py      <-- Package initialization file
-│   └── pipeline.py      <-- Main logic script
+│   └── pipeline.py      <-- Main ETL pipeline script
+│   └── test_pipeline.py   <-- Automated unit tests
 │
 ├── .gitignore           <-- Excludes compilation and system cache files
 └── README.md            <-- Professional system documentation
 ```
 
 ## Installation and Execution
-1. Clone the clean code repository:
+1. Clone the repository:
    ```bash
    git clone https://github.com/micur7-lang/nba-performance-analytics.git
    ```
-2. Step inside the application scope:
+2. Step inside the project folder:
    ```bash
    cd nba-performance-analytics
    ```
